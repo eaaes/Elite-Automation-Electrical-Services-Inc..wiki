@@ -12,7 +12,7 @@ Before you choose any contractor for **[Electrical Services](https://www.eaaes.c
 
 It is the most common type of panel that serves as the main point of distribution and control for electrical circuits in your home.
 
-Sub Panel
+**Sub Panel**
 
 It acts as an extension of the main panel and helps to manage the electrical distribution of specific areas without overcrowding the main panel.
 
@@ -44,4 +44,4 @@ It is very crucial to ensure the right location of the electrical panel. It is m
 
 While construction electrical panel, it is very important to maintain precision and safety. Whether you are a DIY enthusiast or a seasoned pro with knowledge and experience, you can bring it closer to perfection.
 
-Need professional help? Call Now 6615782677 or **[Contact Us](https://www.eaaes.com/contact-us)** to share your requirements and get started with expert assistance.
+Need professional help? **Call Now 6615782677** or **[Contact Us](https://www.eaaes.com/contact-us)** to share your requirements and get started with expert assistance.
