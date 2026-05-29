@@ -21,9 +21,13 @@ Businesses usually need to get their electrical system checked every year becaus
 There are some warning signs that mean you should get your electrical system checked out. These include:
 
 • Circuit breakers that trip a lot
+
 • Outlets that are warm or a different colour
+
 • A buzzing sound coming from switches or panels
+
 • Sparks when you plug in appliances
+
 • Your energy bill is going up suddenly
 
 If you do not pay attention to these problems, they can become safety hazards. A professional electrician can figure out what is wrong. Fix it before it gets worse.
